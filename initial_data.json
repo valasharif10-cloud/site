@@ -1,0 +1,39 @@
+[
+{
+  "model": "auth.user",
+  "pk": 1,
+  "fields": {
+    "password": "pbkdf2_sha256$1500000$FwiUmSCUmAgr6Mhnidt1OT$dmaIZNLE/LVYoLAp5cutr3WuoPzGFx3kMwcHoYMNsBM=",
+    "last_login": "2026-12-16T07:11:13.514Z",
+    "is_superuser": true,
+    "username": "vala",
+    "first_name": "",
+    "last_name": "",
+    "email": "",
+    "is_staff": true,
+    "is_active": true,
+    "date_joined": "2026-12-11T20:06:27.612Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "product.category",
+  "pk": 2,
+  "fields": {
+    "name": "لپتاپ",
+    "image": "categories/LDPlayer_9_27_2026_10_48_33_AM_1.png"
+  }
+},
+{
+  "model": "product.product",
+  "pk": 3,
+  "fields": {
+    "name": "vala",
+    "price": 12999,
+    "category": 2,
+    "description": "sdad",
+    "image": "products/MTA__San_Andreas_12_8_2026_12_29_51_AM.png"
+  }
+}
+]
